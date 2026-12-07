@@ -1,0 +1,24 @@
+{
+ "noticias": [
+  {
+   "id": 1,
+   "fecha": "2026-12-07",
+   "titulo": {
+    "es": "Ondina estrena noticias",
+    "en": "Ondina now has news",
+    "de": "Ondina hat jetzt Neuigkeiten",
+    "fr": "Ondina a désormais ses actualités",
+    "it": "Ondina ora ha le sue novità",
+    "pt": "Ondina agora tem novidades"
+   },
+   "texto": {
+    "es": "Aquí te contaremos las novedades de Ondina y te avisaremos cuando haya una versión nueva.",
+    "en": "This is where we will tell you what is new in Ondina and let you know when there is a new version.",
+    "de": "Hier erzählen wir dir, was es bei Ondina Neues gibt, und sagen dir Bescheid, wenn es eine neue Version gibt.",
+    "fr": "C’est ici que nous vous raconterons les nouveautés d’Ondina et que nous vous préviendrons quand il y aura une nouvelle version.",
+    "it": "Qui ti racconteremo le novità di Ondina e ti avviseremo quando ci sarà una nuova versione.",
+    "pt": "Aqui vamos contar as novidades de Ondina e avisar você quando houver uma nova versão."
+   }
+  }
+ ]
+}
